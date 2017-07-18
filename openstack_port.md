@@ -2,6 +2,8 @@
 
 端口情况可以使用ss -tanp命令进行查看
 
+监听的所有端口`ss -tanp | grep LISTEN`
+
 ### keystone
 
 > * 35357  --admin
