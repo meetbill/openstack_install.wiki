@@ -1,11 +1,5 @@
 Welcome to the openstack_install wiki!
 
-## 提前准备
+## Centos7.3 上部署openstack(mitaka)
 
-```
-systemctl stop NetworkManager
-systemctl disable NetworkManager
-
-systemctl stop firewalld
-systemctl disable firewalld
-```
+* [部署前准备](https://github.com/BillWang139967/openstack_install/wiki/ready)
