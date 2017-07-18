@@ -21,3 +21,12 @@
 
 > * 9191   --Glance Registry
 > * 9292   --Glance API
+
+### neutron
+
+> * 9696 --neutron
+
+### nova
+
+> * 6080   --nova-novncproxy
+> * 8774、8775 --nova-api
