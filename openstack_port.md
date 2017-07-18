@@ -4,6 +4,14 @@
 
 监听的所有端口`ss -tanp | grep LISTEN`
 
+### 基础服务
+
+> * 22	        --SSH
+> * 3306	--MariaDB（MySQL）
+> * 27017	--MongoDB
+> * 5672、25672	--RabbitMQ
+> * 11211       --Memcached
+
 ### keystone
 
 > * 35357  --admin
