@@ -9,7 +9,7 @@
 > * 22	        --SSH
 > * 3306	--MariaDB（MySQL）
 > * 27017	--MongoDB(Telemetry计量数据收集服务，没有进行安装)
-> * 5672、25672	--RabbitMQ(nova计算服务需要)
+> * 5672、25672	--RabbitMQ(nova计算服务需要,以及neutron的linux_bridge代理需要)
 > * 11211       --Memcached(horizon界面服务需要)
 
 ### keystone
