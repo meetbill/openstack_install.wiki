@@ -8,7 +8,7 @@
 
 > * 22	        --SSH
 > * 3306	--MariaDB（MySQL）
-> * 27017	--MongoDB
+> * 27017	--MongoDB(Telemetry计量数据收集服务，没有进行安装)
 > * 5672、25672	--RabbitMQ
 > * 11211       --Memcached
 
