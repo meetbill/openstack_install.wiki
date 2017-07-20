@@ -34,9 +34,8 @@ TYPE=Ethernet
 ONBOOT="yes"
 BOOTPROTO="none"
 ```
-重启网络以激活修改`systemctl restart network`。
 
-小提示，虚拟机新增的网卡没有生成配置文件时可以使用 `#nmcli con`命令获取网卡的uuid
+小提示，虚拟机新增的网卡没有生成配置文件时可以使用 `#nmcli con`命令获取网卡的uuid(此命令需要NetworkManager服务支持)
 
 ### 关掉 NetworkManager 和 防火墙
 ```
@@ -46,6 +45,10 @@ systemctl disable NetworkManager
 systemctl stop firewalld
 systemctl disable firewalld
 ```
+
+### 重启网络
+
+重启网络以激活修改`systemctl restart network`。
 
 ### 添加DNS
 
