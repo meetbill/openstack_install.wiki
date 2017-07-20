@@ -15,6 +15,7 @@
 # 修改以下内容
 ONBOOT=Yes
 BOOTPROTO=Static
+
 # 新增以下内容
 IPADDR=10.0.0.11
 NETMASK=255.255.255.0
