@@ -10,6 +10,29 @@
 
 ### 配置网卡
 
+将第一个接口配置为管理网络接口：
+```
+IPADDR=10.0.0.11
+NETMASK=255.255.255.0
+GATEWAY=10.0.0.1
+ONBOOT=Yes
+BOOTPROTO=Static
+```
+provider 网络接口使用一个特殊的配置，不分配给它IP地址。配置第二块网卡作为 provider 网络：
+
+将其中的 INTERFACE_NAME替换为实际的接口名称。例如，eth1 或者*ens224*。
+
+编辑``/etc/sysconfig/network-scripts/ifcfg-INTERFACE_NAME``文件包含以下内容：
+```
+不要改变 键``HWADDR`` 和 UUID 。
+
+DEVICE=INTERFACE_NAME
+TYPE=Ethernet
+ONBOOT="yes"
+BOOTPROTO="none"
+```
+重启网络以激活修改`systemctl restart network`。
+
 小提示，虚拟机新增的网卡没有生成配置文件时可以使用 `#nmcli con`命令获取网卡的uuid
 
 ### 关掉 NetworkManager 和 防火墙
