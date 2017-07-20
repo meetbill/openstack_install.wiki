@@ -5,7 +5,7 @@
 git clone https://github.com/BillWang139967/openstack_install.git
 ```
 
-### 部署 controller 节点
+### 1 部署 controller 节点
  
 #### (1)修改配置文件
 ```
@@ -24,7 +24,17 @@ PROVIDER_INTERFACE="ens36"
 ```
 #bash main-installer.sh controller
 ```
-### 部署 compute  节点
+### 2 部署 compute  节点
+
+#### (1)修改主机名
+```
+#hostnamectl set-hostname  compute1
+```
+注:如果是第二台计算节点，则主机名修改为`compute2`
+
+#### (2)执行安装
+
+计算节点是通过`主机名`来判断执行的机器是哪台的compute
 ```
 #bash main-installer.sh compute
 ```
