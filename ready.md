@@ -1,4 +1,11 @@
-## 提前准备
+## 安装操作系统
+
+* CentOS7.3 双网卡(两台)
+* 安装时配置
+    * Minimal Install
+    * timezone Asia/Shanghai
+
+## 安装完操作系统后做的事情
 
 ### 配置网卡
 
