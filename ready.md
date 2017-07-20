@@ -12,11 +12,13 @@
 
 将第一个接口配置为管理网络接口：
 ```
+# 修改以下内容
+ONBOOT=Yes
+BOOTPROTO=Static
+# 新增以下内容
 IPADDR=10.0.0.11
 NETMASK=255.255.255.0
 GATEWAY=10.0.0.1
-ONBOOT=Yes
-BOOTPROTO=Static
 ```
 provider 网络接口使用一个特殊的配置，不分配给它IP地址。配置第二块网卡作为 provider 网络：
 
