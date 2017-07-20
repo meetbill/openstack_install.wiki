@@ -10,6 +10,8 @@
 
 ### 配置网卡
 
+网卡路径`/etc/sysconfig/network-scripts/ifcfg-INTERFACE_NAME`
+
 (1)将第一个接口配置为管理网络接口：
 ```
 # 修改以下内容
