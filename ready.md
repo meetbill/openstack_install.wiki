@@ -3,7 +3,8 @@
 * CentOS7.3 双网卡(两台)
 * 安装时配置
     * Minimal Install
-    * timezone Asia/Shanghai
+    * [timezone] Asia/Shanghai
+    * [language] English
 
 ## 安装完操作系统后做的事情
 
