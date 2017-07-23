@@ -9,4 +9,5 @@
 
 * [部署前准备](https://github.com/BillWang139967/openstack_install/wiki/ready)
 * [进行部署 openstack](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy)
+* [创建虚拟机](https://github.com/BillWang139967/openstack_install/wiki/create_vm)
 
