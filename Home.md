@@ -5,6 +5,7 @@
 * [openstack 版本](https://github.com/BillWang139967/openstack_install/wiki/openstack_version)
 * [openstack 端口](https://github.com/BillWang139967/openstack_install/wiki/openstack_port)
 * [openstack 配置文件位置](https://github.com/BillWang139967/openstack_install/wiki/openstack_configfile)
+* [openstack 相关服务](https://github.com/BillWang139967/openstack_install/wiki/openstack_server)
 
 ## Centos7.3 上部署openstack(mitaka)
 
