@@ -12,3 +12,7 @@
 * [查看服务状态](https://github.com/BillWang139967/openstack_install/wiki/openstack_check)
 * [创建虚拟机](https://github.com/BillWang139967/openstack_install/wiki/create_vm)
 
+## openstack 原理图
+
+* [neutron](https://github.com/BillWang139967/openstack_install/wiki/openstack_neutron)
+
