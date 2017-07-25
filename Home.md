@@ -2,6 +2,7 @@
 
 ## openstack 相关内容
 
+* [openstack 版本](https://github.com/BillWang139967/openstack_install/wiki/openstack_version)
 * [openstack 端口](https://github.com/BillWang139967/openstack_install/wiki/openstack_port)
 * [openstack 配置文件位置](https://github.com/BillWang139967/openstack_install/wiki/openstack_configfile)
 
