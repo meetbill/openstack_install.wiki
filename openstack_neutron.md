@@ -21,3 +21,31 @@
 * neutron-agent ： 处理 Plugin 的请求，负责在 network provider 上真正实现各种网络功能。和 plugin 是一一对应的关系，
 
 Neutron，其实和其他的OpenStack组件差不多，他都是一个中间层，自己基本不干具体的活，通过插件的机制，调用第三方的组件来完成相关的功能。
+
+## 继续深入
+
+### Linux bridge 和OVS
+
+linuxbridge和OVS，可以干的活是支持不同的网络，目前这两种Driver，都可以实现下面几种网络功能。
+
+* local
+* flat
+* vlan
+* vxlan
+* GRE (linux bridge 不支持）
+
+那么这5种网络里，local网络，主要是用于测试，GRE网络，目前社区已经基本处于维护，大家基本也可以不考虑。所以大家只需要了解其中3种就可以。
+
+OpenStack的网络里，可以有4种的网络流量
+
+* 管理网络：消息队列和数据库访问的网络
+* API网络：外部调用API
+* External：连接外网（provider 网络）
+* Guest：虚拟机互相通讯网络 （Tenant 网络）
+
+4种网络里，和Neutron有关的就是External和Guest，Provider网络和Tenant 网络。
+
+对于Provider 网络和Tenant 网络，技术实现基本都是一样的，区别仅仅在于
+
+* Provider 网络，是有管理员创建，常用的网络是：Flat和Vlan。vxlan基本是没有使用的可能性。
+* Tenant 网络，是由用户自己创建，可以设置的选项就是 vlan，vxlan和flat，local主要是测试使用。
