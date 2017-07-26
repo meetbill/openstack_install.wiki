@@ -1,5 +1,7 @@
 # openstack
 
+OpenStack是一个云平台管理的项目，它不是一个软件，主要参考亚马逊AWS，由很多其他开源软件整合而成的。
+
 ## openstack 相关内容
 
 * [openstack 版本](https://github.com/BillWang139967/openstack_install/wiki/openstack_version)
