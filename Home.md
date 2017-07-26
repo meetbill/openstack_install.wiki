@@ -8,7 +8,7 @@
 * [openstack 相关服务](https://github.com/BillWang139967/openstack_install/wiki/openstack_server)
 
 ## Centos7.3 上部署openstack(mitaka)
-
+* [官方部署手册 mitaka](https://docs.openstack.org/liberty/zh_CN/install-guide-rdo/)
 * [部署前准备](https://github.com/BillWang139967/openstack_install/wiki/ready)
 * [进行部署 openstack](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy)
 * [查看服务状态](https://github.com/BillWang139967/openstack_install/wiki/openstack_check)
