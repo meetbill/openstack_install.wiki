@@ -20,3 +20,7 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 
 * [neutron](https://github.com/BillWang139967/openstack_install/wiki/openstack_neutron)
 
+## 其他
+
+【转载】[如何学习OpenStack](http://www.chenshake.com/learn-how-openstack/)
+
