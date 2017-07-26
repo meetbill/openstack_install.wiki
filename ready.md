@@ -5,7 +5,7 @@
 
 ## 安装操作系统
 
-* CentOS7.3 双网卡(两台)
+* CentOS7.3 双网卡(两台)---[点击下载ISO](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-Minimal-1611.iso)
 * 安装时配置
     * Minimal Install
     * [timezone] Asia/Shanghai
