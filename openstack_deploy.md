@@ -38,3 +38,9 @@ PROVIDER_INTERFACE="ens36"
 ```
 #bash main-installer.sh compute
 ```
+#### 如何在已装compute的机器上重新安装
+
+```
+#rm -rf /etc/openstack-control-script-config
+#bash main-installer.sh compute
+```
