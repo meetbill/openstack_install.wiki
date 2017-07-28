@@ -40,6 +40,7 @@ PROVIDER_INTERFACE="ens36"
 ```
 #### 如何在已装compute的机器上重新安装
 
+比如修改 compute1 物理机IP时，可以修改配置文件后，再执行以下操作
 ```
 #rm -rf /etc/openstack-control-script-config
 #bash main-installer.sh compute
