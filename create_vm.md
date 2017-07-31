@@ -18,4 +18,4 @@ PROVIDER_NETWORK_CIDR=192.168.1.0/24
 执行此脚本
 ### 创建虚拟机
 
-* (1)使用demo账户登陆web控制台，http://controller/dashboard/进行创建机器
+* (1)使用demo账户登陆web控制台，`http://controller/dashboard/` 进行创建机器
