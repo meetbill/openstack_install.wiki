@@ -18,4 +18,6 @@ PROVIDER_NETWORK_CIDR=192.168.1.0/24
 执行此脚本
 ### 创建虚拟机
 
-* (1)使用demo账户登陆web控制台，`http://controller/dashboard/` 进行创建机器
+* (1)修改本地 windows 机器 hosts 文件，添加`controller`记录，可以使用此工具[修改windows hosts文件程序](https://github.com/BillWang139967/windows_tools)
+  * 此操作主要是查看创建的虚拟机的控制台vnc时使用
+* (2)使用demo账户登陆web控制台，`http://controller/dashboard/` 进行创建机器
