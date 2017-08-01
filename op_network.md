@@ -6,4 +6,6 @@ systemctl status network。
 
 解决：
 在日志文件中查看具体的错误原因：
+```
 # cat /var/log/messages |grep network
+```
