@@ -38,7 +38,7 @@ GATEWAY=10.0.0.1
 
 DEVICE=INTERFACE_NAME
 TYPE=Ethernet
-ONBOOT="yes"
+ONBOOT=yes
 BOOTPROTO="none"
 ```
 
