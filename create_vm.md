@@ -1,6 +1,8 @@
 ## 创建虚拟机
 ### 创建网络
 
+在 controller 机器上执行以下脚本，进行创建网络
+
 修改`openstack_install/tools/create_net.sh`配置文件
 
 ```
