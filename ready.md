@@ -57,6 +57,8 @@ systemctl disable firewalld
 
 重启网络以激活修改`systemctl restart network`。
 
+重启网络失败时可以[戳这](https://github.com/BillWang139967/openstack_install/wiki/op_network)根据步骤进行排查问题
+
 ### 添加DNS
 
 ```
