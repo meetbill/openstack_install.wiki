@@ -9,3 +9,4 @@ systemctl status network。
 ```
 # cat /var/log/messages |grep network
 ```
+然后根据日志中的提示进行解决
