@@ -2,7 +2,7 @@
 ## 1 简介
 ### 1.1 什么是RDO
    ```
-   简单讲就是个社区，社区的人们热忠于让 openstack 更完美和平滑地运行在RHEL及其衍生品（Centos,Fedora,Scientific Linux）。
+   简单讲就是个社区
    对于在Centos/RHEL系统上使用openstack的用户来说，这里是最活跃的社区之一。
    此社区为OpenStack的RPM包 发布提供支持，并且鼓励人们到社区官网提问题或作贡献。
    ```
