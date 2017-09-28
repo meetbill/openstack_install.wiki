@@ -5,7 +5,7 @@
 . /etc/openstack-control-script-config/admin-openrc 
 
 # (2)查看网络
-neutron agent-list
+openstack network agent list
 
 # (3)查看nova
 openstack compute service list
