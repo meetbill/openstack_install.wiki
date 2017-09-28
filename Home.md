@@ -26,6 +26,6 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 
 ## 其他
 
-【转载】[如何学习OpenStack](http://www.chenshake.com/learn-how-openstack/)
-【RDO】[RDO安装](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
+* 【转载】[如何学习OpenStack](http://www.chenshake.com/learn-how-openstack/)
+* 【RDO】[RDO安装](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
 
