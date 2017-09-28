@@ -32,7 +32,12 @@ packstack --gen-answer-file my_answers.txt
 < CONFIG_AODH_INSTALL=n
 < CONFIG_GNOCCHI_INSTALL=n
 ```
-进行部署
+进行部署(8G内存大约25分钟)
 ```
 packstack --answer-file my_answers.txt
+
+执行后
+Applying IP_controller.pp-------------大约15分钟
+Applying IP_network.pp----------------大约3分钟
+Applying IP_compute.pp----------------大约3分钟
 ```
