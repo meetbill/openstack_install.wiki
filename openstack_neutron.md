@@ -24,7 +24,7 @@ Neutron，其实和其他的OpenStack组件差不多，他都是一个中间层�
 
 ## 继续深入
 
-### Linux bridge 和OVS
+### Linux bridge 和OVS(openvswitch)
 
 linuxbridge和OVS，可以干的活是支持不同的网络，目前这两种Driver，都可以实现下面几种网络功能。
 
