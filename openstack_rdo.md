@@ -5,6 +5,7 @@
    简单讲就是个社区
    对于在Centos/RHEL系统上使用openstack的用户来说，这里是最活跃的社区之一。
    此社区为OpenStack的RPM包 发布提供支持，并且鼓励人们到社区官网提问题或作贡献。
+   RDO 是一套 Puppet 的 Openstack 模块
    ```
 ### 1.2 什么是Packstack
    ```
