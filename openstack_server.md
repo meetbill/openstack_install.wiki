@@ -18,7 +18,10 @@ Service与Endpoint关系介绍：
 Admin是用作管理用途的，如它能够修改user/tenant(project)。
 public 是让客户调用的，比如可以部署在外网上让客户可以管理自己的云。
 internal是openstack内部调用的。
-三种endpoints 在网络上开放的权限一般也不同。Admin通常只能对内网开放，public通常可以对外网开放，internal通常只能对安装有openstack对服务的机器开放。
+三种endpoints 在网络上开放的权限一般也不同。
+Admin通常只能对内网开放
+public通常可以对外网开放
+internal通常只能对安装有openstack对服务的机器开放。
 ```
 
 ### glance
