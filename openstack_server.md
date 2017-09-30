@@ -25,9 +25,18 @@ internal通常只能对安装有openstack对服务的机器开放。
 ```
 
 ### glance
-------需要连接数据库(3306)/keystone(5000普通用户，35357admin)/memcached(11211)
+------需要连接的服务
+> * 数据库(3306)
+> * keystone(5000普通用户，35357admin)
+> * memcached(11211)
 ### nova
-------需要连接数据库(3306)/keystone(5000普通用户，35357admin)/memcached(11211)
+------需要连接的服务
+> * 数据库(3306)
+> * keystone(5000普通用户，35357admin)
+> * memcached(11211)
+> * Rabbit
+
+-----本身服务
 * openstack-nova-api.service
 * openstack-nova-consoleauth.service 
 * openstack-nova-scheduler.service
