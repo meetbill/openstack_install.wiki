@@ -44,7 +44,8 @@ internal通常只能对安装有openstack对服务的机器开放。
 * openstack-nova-novncproxy.service
 -----额外配置
 ```
-# 设置添加计算节点后无需在控制节点上进行执行"nova-manage cell_v2 discover_hosts"进行发现计算节点
+# 设置添加计算节点后无需在控制节点进行操作
+# 不配置时需在控制节点上执行"nova-manage cell_v2 discover_hosts"进行发现计算节点
 /etc/nova/nova.conf
 [scheduler]
 discover_hosts_in_cells_interval = 300
