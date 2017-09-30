@@ -42,6 +42,7 @@ internal通常只能对安装有openstack对服务的机器开放。
 * openstack-nova-scheduler.service
 * openstack-nova-conductor.service 
 * openstack-nova-novncproxy.service
+
 -----额外配置
 ```
 # 设置添加计算节点后无需在控制节点进行操作
