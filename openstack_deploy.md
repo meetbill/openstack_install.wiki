@@ -9,7 +9,7 @@ git clone https://github.com/BillWang139967/openstack_install.git
  
 #### (1)修改配置文件
 ```
-openstack_install/etc/main-config.rc.
+openstack_install/etc/main-config.rc
 ```
 修改
 ```
@@ -22,7 +22,7 @@ PROVIDER_INTERFACE="ens36"
 ```
 #### (2)执行安装
 ```
-#bash main-installer.sh controller
+#bash main-installer.sh controller install
 ```
 ### 2 部署 compute  节点
 
@@ -36,7 +36,7 @@ PROVIDER_INTERFACE="ens36"
 
 计算节点是通过`主机名`来判断执行的机器是哪台的compute
 ```
-#bash main-installer.sh compute
+#bash main-installer.sh compute install
 ```
 #### 如何在已装compute的机器上重新安装
 
