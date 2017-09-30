@@ -52,6 +52,10 @@ internal通常只能对安装有openstack对服务的机器开放。
 ## 2 compute
 
 ### nova
+------需要连接的服务
+> * keystone(5000普通用户，35357admin)
+> * memcached(11211)
+> * Rabbit
 * libvirtd.service 
 * openstack-nova-compute.service
 ### neutron
