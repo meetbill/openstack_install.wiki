@@ -4,7 +4,7 @@
 
 ### 原理图
 
-![Screenshot](https://github.com/BillWang139967/openstack_install/blob/master/images/principle/neutron.png)
+![Screenshot](https://github.com/BillWang139967/openstack_install/blob/master/doc/images/principle/neutron.png)
 
 ### neutron包含组件及功能介绍：
 
