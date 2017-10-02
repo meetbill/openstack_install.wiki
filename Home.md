@@ -11,7 +11,7 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 
 ## Centos7.3 上部署openstack(ocata)
 * 阅读
-  * [官方部署手册 ocata](https://docs.openstack.org/ocata/install-guide-rdo/)----新手入门时，建议先根据官方文档进行操作，再使用脚本完成相关操作
+  * [官方部署手册 ocata](https://docs.openstack.org/ocata/install-guide-rdo/)
   * [项目结构](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy_arch)
 * 实践
   * [部署实践--部署前准备](https://github.com/BillWang139967/openstack_install/wiki/ready)
