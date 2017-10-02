@@ -16,8 +16,9 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * [部署实践--查看服务状态](https://github.com/BillWang139967/openstack_install/wiki/openstack_check)
 * [部署实践--创建虚拟机](https://github.com/BillWang139967/openstack_install/wiki/create_vm)
 
-## 运维
+## 运维(高级)
 
+* [单独执行本项目中的脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_sub_deploy)
 * [在部署完成的机器上修改物理机的IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
 
 ## openstack 原理图
