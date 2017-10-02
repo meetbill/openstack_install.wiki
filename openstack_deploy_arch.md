@@ -31,3 +31,14 @@ openstack_install
 └── tools
     └── create_net.sh
 ```
+### 执行过程
+
+main-installer.sh 执行方法
+```
+USAGE: main-installer.sh controller|compute  install|config|check
+```
+main-installer.sh 的第一个参数表示是控制节点还是计算节点 第二个参数表示是安装/重新配置服务/检查服务
+
+执行脚本后，程序会将 `openstack_install/etc` 下的配置文件拷贝到 `/etc/openstack-control-script-config/` 目录下
+
+然后依次执行对应服务中的脚本 
