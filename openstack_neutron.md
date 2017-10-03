@@ -31,10 +31,10 @@ linuxbridge和OVS，可以干的活是支持不同的网络，目前这两种Dri
 * local
 * flat
 * vlan
-* vxlan
+* vxlan【self-service 网络】
 * GRE (linux bridge 不支持）
 
-那么这5种网络里，local网络，主要是用于测试，GRE网络，目前社区已经基本处于维护，大家基本也可以不考虑。所以大家只需要了解其中3种就可以。
+那么这5种网络里，`local网络，主要是用于测试，GRE网络，目前社区已经基本处于维护`，大家基本也可以不考虑。所以大家只需要了解其中3种就可以。
 
 OpenStack的网络里，可以有4种的网络流量
 
@@ -43,7 +43,7 @@ OpenStack的网络里，可以有4种的网络流量
 * External：连接外网（provider 网络）
 * Guest：虚拟机互相通讯网络 （Tenant 网络）
 
-4种网络里，和Neutron有关的就是External和Guest，Provider网络和Tenant 网络。
+4种网络里，`和Neutron有关的就是 External 和 Guest，即 Provider 网络和 Tenant 网络`
 
 对于Provider 网络和Tenant 网络，技术实现基本都是一样的，区别仅仅在于
 
