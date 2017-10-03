@@ -47,5 +47,5 @@ OpenStack的网络里，可以有4种的网络流量
 
 对于Provider 网络和Tenant 网络，技术实现基本都是一样的，区别仅仅在于
 
-* Provider 网络，是有管理员创建，常用的网络是：Flat和Vlan。vxlan基本是没有使用的可能性。
-* Tenant 网络，是由用户自己创建，可以设置的选项就是 vlan，vxlan和flat，local主要是测试使用。
+* Provider 网络，是有管理员创建，常用的网络是：Flat和Vlan。vxlan基本是没有使用的可能性。默认为【flat】
+* Tenant 网络，是由用户自己创建，可以设置的选项就是 vlan，vxlan和flat，local主要是测试使用。默认为【vxlan】
