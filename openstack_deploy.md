@@ -1,13 +1,28 @@
-## 部署openstack
-### 下载
+## 部署 openstack
+
+<!-- vim-markdown-toc GFM -->
+* [1 下载](#1-下载)
+* [2 部署 controller 节点](#2-部署-controller-节点)
+    * [2.1 修改配置文件](#21-修改配置文件)
+    * [2.2 执行安装](#22-执行安装)
+* [3 部署 compute 节点](#3-部署-compute-节点)
+    * [3.1 修改主机名](#31-修改主机名)
+    * [3.2 执行安装](#32-执行安装)
+* [4 其他配置](#4-其他配置)
+    * [4.1 网络选项](#41-网络选项)
+* [5 FAQ](#5-faq)
+    * [5.1 如何在已装 compute 的机器上重新安装](#51-如何在已装-compute-的机器上重新安装)
+
+<!-- vim-markdown-toc -->
+## 1 下载
 
 ```
 git clone https://github.com/BillWang139967/openstack_install.git
 ```
 
-### 1 部署 controller 节点
- 
-#### (1)修改配置文件
+## 2 部署 controller 节点
+
+### 2.1 修改配置文件
 ```
 openstack_install/etc/main-config.rc
 ```
@@ -20,27 +35,40 @@ COMPUTE_NODES_IP="192.168.1.128"
 # provider 物理网卡名称
 PROVIDER_INTERFACE="ens36"
 ```
-#### (2)执行安装
+### 2.2 执行安装
 ```
 #bash main-installer.sh controller install
 ```
-### 2 部署 compute  节点
+## 3 部署 compute 节点
 
-#### (1)修改主机名
+### 3.1 修改主机名
 ```
 #hostnamectl set-hostname  compute1
 ```
-注:如果是第二台计算节点，则主机名修改为`compute2`
+注：如果是第二台计算节点，则主机名修改为`compute2`
 
-#### (2)执行安装
+### 3.2 执行安装
 
-计算节点是通过`主机名`来判断执行的机器是哪台的compute
+计算节点是通过`主机名`来判断执行的机器是哪台的 compute
 ```
 #bash main-installer.sh compute install
 ```
-#### 如何在已装compute的机器上重新安装
+## 4 其他配置
 
-比如修改 compute1 物理机IP时，可以修改配置文件后，再执行以下操作
+### 4.1 网络选项
+```
+# Provider networks
+NETWORK_OPT="provider"
+
+# Self-service networks
+NETWORK_OPT="self-service"
+```
+个人理解是，provider 和 self-service 网络是包含关系，self-service 在 provider 的基础上添加了 vxlan 的支持，同时增加了 neutron-l3-agent 服务（路由管理）
+
+## 5 FAQ
+### 5.1 如何在已装 compute 的机器上重新安装
+
+比如修改 compute1 物理机 IP 时，可以修改配置文件后，再执行以下操作
 ```
 #rm -rf /etc/openstack-control-script-config
 #bash main-installer.sh compute
