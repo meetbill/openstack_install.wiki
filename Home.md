@@ -18,6 +18,8 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
   * [部署实践--进行部署](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy)
   * [部署实践--查看服务状态](https://github.com/BillWang139967/openstack_install/wiki/openstack_check)
   * [部署实践--创建虚拟机](https://github.com/BillWang139967/openstack_install/wiki/create_vm)
+* 其他部署方法
+  * [RDO](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
 
 ## 运维(高级)
 
@@ -32,9 +34,8 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 ## 其他
 
 * 【转载】[如何学习OpenStack](http://www.chenshake.com/learn-how-openstack/)
-* 【RDO】[RDO安装](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
-* 【部署】[ocata 安装过程脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_install_process)
 * 【todo】[待做事项](https://github.com/BillWang139967/openstack_install/wiki/todo)
+
 ## 比较好的参考资料
 
 * [tigerlinux](https://github.com/tigerlinux)
