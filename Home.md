@@ -24,7 +24,7 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * [单独执行本项目中的脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_sub_deploy)
 * [在部署完成的机器上修改物理机的IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
 
-## openstack 原理图
+## openstack 原理
 
 * [创建虚拟机流程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
 * [neutron](https://github.com/BillWang139967/openstack_install/wiki/openstack_neutron)
@@ -34,7 +34,7 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * 【转载】[如何学习OpenStack](http://www.chenshake.com/learn-how-openstack/)
 * 【RDO】[RDO安装](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
 * 【部署】[ocata 安装过程脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_install_process)
-
+* 【todo】[待做事项](https://github.com/BillWang139967/openstack_install/wiki/todo)
 ## 比较好的参考资料
 
 * [tigerlinux](https://github.com/tigerlinux)
