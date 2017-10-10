@@ -7,7 +7,7 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * [openstack 版本](https://github.com/BillWang139967/openstack_install/wiki/openstack_version)
 * [openstack 端口](https://github.com/BillWang139967/openstack_install/wiki/openstack_port)
 * [openstack 配置文件位置](https://github.com/BillWang139967/openstack_install/wiki/openstack_configfile)
-* [openstack 相关服务](https://github.com/BillWang139967/openstack_install/wiki/openstack_server)
+* [openstack 服务部署顺序及依赖关系](https://github.com/BillWang139967/openstack_install/wiki/openstack_server)
 * [openstack 服务数据存储位置(待更新)]
 
 ## Centos7.3 上部署openstack(ocata)
