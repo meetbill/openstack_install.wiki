@@ -74,7 +74,26 @@ NETWORK_OPT="self-service"
 
 ### 5.2 重新部署控制节点
 
-停止数据库服务，清理 /var/lib/mysql/ 目录
+#### 5.2.1 重新部署 environment
+
+```
+# 清理 mysql 数据
+systemctl stop mariadb.service
+cd /var/lib/mysql/
+rm -rf *
+
+# 清理 rabbitmq 数据
+systemctl stop rabbitmq-server.service
+cd /var/lib/rabbitmq
+rm -rf *
+
+# 清理控制节点 environment 安装标记
+rm -rf /etc/openstack-control-script-config/environment-installed
+
+# 重新部署 environment
+cd /root/openstack_install-master/scripts/controller
+sh environment.sh
+```
 
 ### 5.3 如何在已装 compute 的机器上重新安装
 
