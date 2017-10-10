@@ -7,7 +7,8 @@
     * [2.2 执行安装](#22-执行安装)
 * [3 部署 compute 节点](#3-部署-compute-节点)
     * [3.1 修改主机名](#31-修改主机名)
-    * [3.2 执行安装](#32-执行安装)
+    * [3.2 修改配置文件](#32-修改配置文件)
+    * [3.3 执行安装](#33-执行安装)
 * [4 其他配置](#4-其他配置)
     * [4.1 网络选项](#41-网络选项)
 * [5 FAQ](#5-faq)
@@ -50,9 +51,25 @@ PROVIDER_INTERFACE="ens36"
 ```
 注：如果是第二台计算节点，则主机名修改为`compute2`
 
-### 3.2 执行安装
+### 3.2 修改配置文件
+```
+openstack_install/etc/main-config.rc
+```
+修改
+```
+# controller IP
+CONTROLLER_NODES_IP="192.168.1.32"
+# computer IP
+COMPUTE_NODES_IP="192.168.1.128"
+# provider 物理网卡名称
+PROVIDER_INTERFACE="ens36"
+```
+### 3.3 执行安装
 
 计算节点是通过`主机名`来判断执行的机器是哪台的 compute
+
+`需要控制节点部署 OK 后，再进行部署计算节点`
+
 ```
 #bash main-installer.sh compute install
 ```
@@ -71,11 +88,15 @@ NETWORK_OPT="self-service"
 ## 5 FAQ
 ### 5.1 部署过程中异常时解决方法
 
-查看对应服务日志查找解决方法，同时可以根据
+查看对应服务日志查找解决方法，同时可以根据官网部署手册查看出错地方
 
 ### 5.2 重新部署控制节点
 
 #### 5.2.1 重新部署 environment
+
+什么情况下重新部署 environment?
+
+environment 部署失败时执行下面步骤进行重新部署 environment 。其他组件部署失败时无需操作下面步骤。
 
 ```
 # 清理 mysql 数据
