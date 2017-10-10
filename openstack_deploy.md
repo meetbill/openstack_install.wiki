@@ -74,7 +74,7 @@ NETWORK_OPT="self-service"
 
 ### 5.2 重新部署控制节点
 
-停
+停止数据库服务，清理 /var/lib/mysql/ 目录
 
 ### 5.3 如何在已装 compute 的机器上重新安装
 
