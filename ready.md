@@ -1,3 +1,16 @@
+## 环境准备
+
+<!-- vim-markdown-toc GFM -->
+* [环境要求](#环境要求)
+* [安装操作系统](#安装操作系统)
+* [安装完操作系统后做的事情](#安装完操作系统后做的事情)
+    * [配置网卡](#配置网卡)
+    * [关掉 NetworkManager 和 防火墙](#关掉-networkmanager-和-防火墙)
+    * [重启网络](#重启网络)
+    * [关掉 selinux](#关掉-selinux)
+    * [添加DNS](#添加dns)
+
+<!-- vim-markdown-toc -->
 ## 环境要求
 
 * controller 4G内存 1核 双网卡
@@ -58,6 +71,13 @@ systemctl disable firewalld
 重启网络以激活修改`systemctl restart network`。
 
 重启网络失败时可以[戳这](https://github.com/BillWang139967/openstack_install/wiki/op_network)根据步骤进行排查问题
+
+### 关掉 selinux
+
+```
+sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config
+setenforce 0 
+```
 
 ### 添加DNS
 
