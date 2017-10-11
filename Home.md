@@ -2,7 +2,7 @@
 
 OpenStack是一个云平台管理的项目，它不是一个软件，主要参考亚马逊AWS，由很多其他开源软件整合而成的。
 
-## openstack 相关内容
+## openstack 基础篇
 
 * [openstack 版本](https://github.com/BillWang139967/openstack_install/wiki/openstack_version)
 * [openstack 端口](https://github.com/BillWang139967/openstack_install/wiki/openstack_port)
@@ -10,7 +10,7 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * [openstack 服务部署顺序及依赖关系](https://github.com/BillWang139967/openstack_install/wiki/openstack_server)
 * [openstack 服务数据存储位置](https://github.com/BillWang139967/openstack_install/wiki/openstack_data)
 
-## Centos7.3 上部署openstack(ocata)
+## openstack 部署篇(Centos7.3 上部署 ocata)
 * 阅读
   * [官方部署手册 ocata](https://docs.openstack.org/ocata/install-guide-rdo/)
   * [项目结构](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy_arch)
@@ -22,15 +22,17 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * 其他部署方法
   * [RDO](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
 
-## 运维(高级)
+## openstack 原理篇
+
+* [创建虚拟机流程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
+* [neutron](https://github.com/BillWang139967/openstack_install/wiki/openstack_neutron)
+
+## openstack 运维篇
 
 * [单独执行本项目中的脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_sub_deploy)
 * [在部署完成的机器上修改物理机的IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
 
-## openstack 原理
 
-* [创建虚拟机流程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
-* [neutron](https://github.com/BillWang139967/openstack_install/wiki/openstack_neutron)
 
 ## 其他
 
