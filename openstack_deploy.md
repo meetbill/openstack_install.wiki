@@ -49,7 +49,9 @@ PROVIDER_INTERFACE="ens36"
 ```
 #hostnamectl set-hostname  compute1
 ```
-注：如果是第二台计算节点，则主机名修改为`compute2`
+注:
+* 如果是第二台计算节点，则主机名修改为`compute2`
+* 执行完命令后，重新使用终端工具连接服务器就可以看到更改后的主机名
 
 ### 3.2 修改配置文件
 ```
