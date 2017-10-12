@@ -1,4 +1,5 @@
 ## linux_bridge
+### 控制节点
 
 部署 openstack 后，创建完网络时，可以通过下面命令在 controller 节点上看到网桥
 
@@ -8,6 +9,7 @@ bridge name	  bridge id	      STP enabled     interfaces
 brqe8f5001c-50	  8000.000c29033a80   no	      ens34
 ......................................................tap9f44921a-33
 ```
+### 计算节点
 创建完虚拟机后，可以在 compute 节点上看到网桥以及新增的 tap 设备
 
 ```
@@ -19,3 +21,4 @@ brqe8f5001c-50		8000.000c29deb063	no		ens192
 							tap43a5d94c-21
 							tapc3a0b5a2-08
 ```
+计算节点上的 bridge 的名称和控制节点上一致，表明是同一个 network
