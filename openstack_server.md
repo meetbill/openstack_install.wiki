@@ -54,9 +54,9 @@ discover_hosts_in_cells_interval = 300
 ### neutron
 * neutron-server.service
 * neutron-linuxbridge-agent.service
-* neutron-dhcp-agent.service 
+* neutron-dhcp-agent.service【创建网络时勾选 dhcp 会使用此服务】 
 * neutron-metadata-agent.service
-* neutron-l3-agent.service【self-service网络时需要 路由服务】
+* neutron-l3-agent.service【self-service 网络时需要 路由服务】
 ## 2 compute
 
 ### nova
