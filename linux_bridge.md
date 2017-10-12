@@ -22,3 +22,14 @@ brqe8f5001c-50		8000.000c29deb063	no		ens192
 							tapc3a0b5a2-08
 ```
 计算节点上的 bridge 的名称和控制节点上一致，表明是同一个 network
+
+查看实例状态(kvm)
+```
+[root@compute1 ~]# virsh list
+ Id    Name                           State
+----------------------------------------------------
+ 1     instance-00000003              running
+ 2     instance-00000004              running
+ 3     instance-00000005              running
+ 4     instance-00000006              running
+```
