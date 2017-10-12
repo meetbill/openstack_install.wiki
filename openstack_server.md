@@ -52,12 +52,11 @@ internal通常只能对安装有openstack对服务的机器开放。
 discover_hosts_in_cells_interval = 300
 ```
 ### neutron
-* systemctl enable
 * neutron-server.service
 * neutron-linuxbridge-agent.service
 * neutron-dhcp-agent.service 
 * neutron-metadata-agent.service
-* neutron-l3-agent.service(self-service网络时需要)
+* neutron-l3-agent.service【self-service网络时需要 路由服务】
 ## 2 compute
 
 ### nova
