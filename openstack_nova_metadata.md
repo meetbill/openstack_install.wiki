@@ -24,6 +24,45 @@ nova-api-metadata 在控制节点上，走 OpenStack 内部管理网络，instan
 
 neutron-metadata-agent 运行在网络节点上。instance 先将 metadata 请求发给 neutron-metadata-agent，neutron-metadata-agent 再将请求转发到 nova-api-metadata。
 
+## 应用
+
+```
+##################################1  instance 从 DHCP 拿地址失败
+Starting network...
+udhcpc (v1.20.1) started
+Sending discover...
+Sending discover...
+Sending discover...
+Usage: /sbin/cirros-dhcpc <up|down>
+No lease, failing
+WARN: /etc/rc3.d/S40-network failed
+cirros-ds 'net' up at 184.33
+##################################2
+checking http://169.254.169.254/2009-04-04/instance-id
+failed 1/20: up 184.51. request failed
+failed 2/20: up 186.79. request failed
+failed 3/20: up 188.86. request failed
+failed 4/20: up 191.01. request failed
+failed 5/20: up 193.08. request failed
+failed 6/20: up 195.15. request failed
+failed 7/20: up 197.30. request failed
+failed 8/20: up 199.36. request failed
+failed 9/20: up 201.43. request failed
+failed 10/20: up 203.58. request failed
+failed 11/20: up 205.65. request failed
+failed 12/20: up 207.72. request failed
+failed 13/20: up 209.87. request failed
+failed 14/20: up 211.93. request failed
+failed 15/20: up 214.01. request failed
+failed 16/20: up 216.19. request failed
+failed 17/20: up 218.26. request failed
+failed 18/20: up 220.33. request failed
+failed 19/20: up 222.52. request failed
+failed 20/20: up 224.58. request failed
+failed to read iid from metadata. tried 20
+no results found for mode=net. up 226.66. searched: nocloud configdrive ec2
+```
+
 ## 场景
 ### 将 ssh public key 添加到 instance
 * (1) 在 `Project -> Compute -> Access & Security` 中创建 Key Pair。
