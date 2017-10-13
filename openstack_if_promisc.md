@@ -1,4 +1,4 @@
-## openstack 物理网卡为混杂模式 promisc
+## openstack provider 物理网卡为混杂模式 promisc
 
 如果你选择在虚拟机内安装，请确保你的hypervisor提供了在public网络接口上禁用MAC地址过滤的方法。即将此网卡设置为混在模式
 
