@@ -16,6 +16,11 @@
 * controller 4G内存 1核 双网卡
 * compute    2G内存 1核 双网卡
 
+`如果你选择在虚拟机内安装，请确保你的 hypervisor 提供了在 public 网络接口上禁用MAC地址过滤的方法。`
+如，在 vsphere 上安装 openstack 需要如下操作
+
+物理机->配置->网络->vswitch属性->vswitch->编辑->安全->设置混杂模式
+
 ## 安装操作系统
 
 * CentOS7.3 双网卡(两台)---[点击下载ISO](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-Minimal-1611.iso)
