@@ -23,7 +23,7 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
   * [RDO](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
 
 ## openstack 原理篇
-
+* [openstack 和 kvm](https://github.com/BillWang139967/openstack_install/wiki/openstack_kvm)
 * [创建虚拟机流程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
 * [neutron](https://github.com/BillWang139967/openstack_install/wiki/openstack_neutron)
   * [linux bridge](https://github.com/BillWang139967/openstack_install/wiki/linux_bridge)
