@@ -28,7 +28,7 @@ brqe8f5001c-50    8000.000c29033a80   no          ens34
 ```
 brqe8f5001c-50 是 `provider` 的网桥,由 admin 创建，其下面的设备有
 
-* 【ens34 provider】   物理网卡
+* 【ens34】  物理网卡
 * 【tap9f44921a-33】   network:dhcp 设备
 
 `tap 设备对应的 IP 及设备可以通过【网络】-【子网】-【端口】中查看`
