@@ -33,16 +33,6 @@ Neutron，其实和其他的 OpenStack 组件差不多，他都是一个中间�
 
 ### Linux bridge 和 OVS(openvswitch)
 
-linuxbridge 和 OVS，可以干的活是支持不同的网络，目前这两种 Driver，都可以实现下面几种网络功能。
-
-* local
-* flat ---------------------------需要物理网卡支持
-* vlan ---------------------------需要物理网卡支持
-* vxlan【self-service 网络】------不需要物理网卡支持
-* GRE (linux bridge 不支持）
-
-那么这 5 种网络里，`local 网络，主要是用于测试，GRE 网络，目前社区已经基本处于维护`，大家基本也可以不考虑。所以大家只需要了解其中 3 种就可以。
-
 OpenStack 的网络里，可以有 4 种的网络流量
 
 * 管理网络：消息队列和数据库访问的网络
@@ -57,6 +47,15 @@ OpenStack 的网络里，可以有 4 种的网络流量
 * Provider 网络，是有管理员创建，常用的网络是：Flat 和 Vlan。vxlan 基本是没有使用的可能性。默认为【flat】
 * Tenant 网络，是由用户自己创建，可以设置的选项就是 vlan，vxlan 和 flat，local 主要是测试使用。默认为【vxlan】
 
+linuxbridge 和 OVS，可以干的活是虚拟不同的网络，目前这两种 Driver，都可以实现下面几种网络功能。
+
+* local
+* flat ---------------------------需要物理网卡支持
+* vlan ---------------------------需要物理网卡支持
+* vxlan【self-service 网络】------不需要物理网卡支持
+* GRE (linux bridge 不支持）
+
+那么这 5 种网络里，`local 网络，主要是用于测试，GRE 网络，目前社区已经基本处于维护`，大家基本也可以不考虑。所以大家只需要了解其中 3 种就可以。
 ### Linux bridge 时第二张网卡为什么无需设置 IP
 
 上面说到 openstack 有 4 种网络里
