@@ -1,6 +1,16 @@
-# openstack
+# openstack(Ocata) 实践
+<!-- vim-markdown-toc GFM -->
+* [openstack 基础篇](#openstack-基础篇)
+* [openstack 部署篇](#openstack-部署篇)
+* [openstack 使用篇](#openstack-使用篇)
+* [openstack 原理篇](#openstack-原理篇)
+* [openstack 运维篇](#openstack-运维篇)
+* [其他](#其他)
+* [比较好的参考资料](#比较好的参考资料)
 
-OpenStack是一个云平台管理的项目，它不是一个软件，主要参考亚马逊AWS，由很多其他开源软件整合而成的。
+<!-- vim-markdown-toc -->
+
+OpenStack 是一个云平台管理的项目，它不是一个软件，主要参考亚马逊 AWS，由很多其他开源软件整合而成的。
 
 ## openstack 基础篇
 
@@ -10,20 +20,24 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * [openstack 服务部署顺序及依赖关系](https://github.com/BillWang139967/openstack_install/wiki/openstack_server)
 * [openstack 服务数据存储位置](https://github.com/BillWang139967/openstack_install/wiki/openstack_data)
 
-## openstack 部署篇(Centos7.3 上部署 ocata)
+## openstack 部署篇
+Centos7.3 上部署 ocata
+
 * 阅读
   * [官方部署手册 ocata](https://docs.openstack.org/ocata/install-guide-rdo/)
   * [项目结构](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy_arch)
 * 部署实践
-  * [部署实践--部署前准备](https://github.com/BillWang139967/openstack_install/wiki/ready)
-  * [部署实践--进行部署](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy)
-  * [部署实践--查看服务状态](https://github.com/BillWang139967/openstack_install/wiki/openstack_check)
-  * [部署实践--创建虚拟机](https://github.com/BillWang139967/openstack_install/wiki/create_vm)
-* 使用实践
-  * [创建常用实例类型]
-  * [上传日常使用镜像]
+  * [部署实践 -- 部署前准备](https://github.com/BillWang139967/openstack_install/wiki/ready)
+  * [部署实践 -- 进行部署](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy)
+  * [部署实践 -- 查看服务状态](https://github.com/BillWang139967/openstack_install/wiki/openstack_check)
+  * [部署实践 -- 创建虚拟机](https://github.com/BillWang139967/openstack_install/wiki/create_vm)
 * 其他部署方法
   * [RDO](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
+
+## openstack 使用篇
+
+* [创建常用实例类型]
+* [日常使用镜像]
 
 ## openstack 原理篇
 * [openstack 和 kvm](https://github.com/BillWang139967/openstack_install/wiki/openstack_kvm)
@@ -37,13 +51,13 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 ## openstack 运维篇
 
 * [单独执行本项目中的脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_sub_deploy)
-* [在部署完成的机器上修改物理机的IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
+* [在部署完成的机器上修改物理机的 IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
 * [openstack issues](https://github.com/BillWang139967/openstack_install/wiki/openstack_issues)
 
 
 ## 其他
 
-* 【转载】[如何学习OpenStack](http://www.chenshake.com/learn-how-openstack/)
+* 【转载】[如何学习 OpenStack](http://www.chenshake.com/learn-how-openstack/)
 * 【todo】[待做事项](https://github.com/BillWang139967/openstack_install/wiki/todo)
 
 ## 比较好的参考资料
