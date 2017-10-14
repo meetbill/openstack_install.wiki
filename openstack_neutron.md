@@ -16,6 +16,13 @@
 
 ![Screenshot](https://github.com/BillWang139967/openstack_install/blob/master/doc/images/principle/neutron.png)
 
+在Neutron里面,有几个基本概念,其实跟物理网络一样.
+
+网络 Network:三层网络, 可以包含多个子网.
+子网 Subnet:三层网络, 每个子网有自己的网络号(CIDR).
+接口 Port:虚拟网络中的接口, 类比物理网络设备上的网线接口.
+路由器 Router: 类比物理网络中的路由器,用于不同三层网络之前通信.
+
 ### neutron 包含组件及功能介绍：
 
 * neutron-server ：对外提供 rest api，接收请求 并将请求分发到不同的 neutron-plugin 上。
