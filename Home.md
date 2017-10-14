@@ -14,11 +14,13 @@ OpenStack是一个云平台管理的项目，它不是一个软件，主要参�
 * 阅读
   * [官方部署手册 ocata](https://docs.openstack.org/ocata/install-guide-rdo/)
   * [项目结构](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy_arch)
-* 实践
+* 部署实践
   * [部署实践--部署前准备](https://github.com/BillWang139967/openstack_install/wiki/ready)
   * [部署实践--进行部署](https://github.com/BillWang139967/openstack_install/wiki/openstack_deploy)
   * [部署实践--查看服务状态](https://github.com/BillWang139967/openstack_install/wiki/openstack_check)
   * [部署实践--创建虚拟机](https://github.com/BillWang139967/openstack_install/wiki/create_vm)
+* 使用实践
+  * [日常使用镜像]
 * 其他部署方法
   * [RDO](https://github.com/BillWang139967/openstack_install/wiki/openstack_rdo)
 
