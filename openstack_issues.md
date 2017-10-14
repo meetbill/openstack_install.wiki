@@ -1,5 +1,7 @@
 ## issues
-### 【ocata】删除虚拟机时，计算节点的 neutron 报错
+### 【ocata】计算节点的 neutron 报错
+#### 出错场景
+挂起/关闭实例时，`/var/log/neutron/linuxbridge-agent.log`中报错，但不影响使用
 ```
 2017-10-12 19:42:47.949 14857 INFO neutron.plugins.ml2.drivers.agent._common_agent [req-de491ea7-0b5f-487e-8c77-5613110f59f1 - - - - -] Linux bridge agent Agent out of sync with plugin!
 2017-10-12 19:42:47.950 14857 INFO neutron.agent.securitygroups_rpc [req-de491ea7-0b5f-487e-8c77-5613110f59f1 - - - - -] Preparing filters for devices set(['tapb4df7cd7-a6', 'tap91343e4a-b8'])
