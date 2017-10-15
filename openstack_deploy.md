@@ -85,7 +85,9 @@ NETWORK_OPT="provider"
 # Self-service networks
 NETWORK_OPT="self-service"
 ```
-个人理解是，provider 和 self-service 网络是包含关系，self-service 在 provider 的基础上添加了 vxlan 的支持，同时增加了 neutron-l3-agent 服务（路由管理）
+个人理解如下:
+* provider 是网络组件里只虚拟了`交换机`
+* self-service 是网络组件里虚拟了`交换机+路由器`
 
 ## 5 FAQ
 ### 5.1 部署过程中异常时解决方法
