@@ -7,7 +7,7 @@ mysql> show variables like 'max_connections';
 +-----------------+-------+
 | Variable_name  | Value |
 +-----------------+-------+
-| max_connections | 151  |
+| max_connections | 214  |
 +-----------------+-------+
 1 row in set (0.00 sec)
 其次，查看服务器响应的最大连接数:
@@ -16,7 +16,7 @@ mysql> show global status like 'Max_used_connections';
 +----------------------+-------+
 | Variable_name    | Value |
 +----------------------+-------+
-| Max_used_connections | 2   |
+| Max_used_connections | 215   |
 +----------------------+-------+
 1 row in set (0.00 sec)
 
