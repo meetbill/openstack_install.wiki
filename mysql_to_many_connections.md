@@ -1,8 +1,8 @@
 ## mysql 提示 “to many connections”
 
 ## 1 查看 mysql 状态
+### 1.1 查看 mysql 的最大连接数
 ```
-首先，我们来查看 mysql 的最大连接数：
 mysql> show variables like 'max_connections';
 +-----------------+-------+
 | Variable_name  | Value |
@@ -10,8 +10,9 @@ mysql> show variables like 'max_connections';
 | max_connections | 214  |
 +-----------------+-------+
 1 row in set (0.00 sec)
-其次，查看服务器响应的最大连接数:
-
+```
+### 1.2 查看服务器响应的最大连接数
+```
 mysql> show global status like 'Max_used_connections';
 +----------------------+-------+
 | Variable_name    | Value |
