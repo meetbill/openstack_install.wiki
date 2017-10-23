@@ -13,7 +13,11 @@
 /var/lib/rabbitmq
 ```
 ## 2 openstack 服务数据存储位置
-
+### 2.1 glance 
+存放镜像
+```
+/var/lib/glance/images
+```
 ### 2.1 nova 
 ```
 /var/lib/nova
