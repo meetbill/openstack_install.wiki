@@ -1,6 +1,13 @@
-# openstack 
+## openstack 
+<!-- vim-markdown-toc GFM -->
+* [1 openstack 简介](#1-openstack-简介)
+* [2 Openstack新建云主机流程图](#2-openstack新建云主机流程图)
+    * [2.1 虚拟机创建过程：](#21-虚拟机创建过程)
+    * [2.2 OpenStack 虚拟机创建过程中镜像格式的的变化过程](#22-openstack-虚拟机创建过程中镜像格式的的变化过程)
 
-## openstack 简介
+<!-- vim-markdown-toc -->
+
+## 1 openstack 简介
 
 OpenStack是一个由NASA（美国国家航空航天局）和Rackspace合作研发并发起的，以Apache许可证授权的自由软件和开放源代码项目。作为一个开源的云计算管理平台项目，旨在为公共及私有云的建设与管理提供软件的开源项目，帮助服务商和企业内部实现类似于 Amazon EC2 和 S3 的云基础架构服务(Infrastructure as a Service, IaaS)。
 
@@ -8,11 +15,11 @@ OpenStack是一个由NASA（美国国家航空航天局）和Rackspace合作研�
 
 ![Screenshot](https://github.com/BillWang139967/openstack_install/blob/master/doc/images/principle/logical.png)
 
-## Openstack新建云主机流程图
+## 2 Openstack新建云主机流程图
+
+### 2.1 虚拟机创建过程：
 
 ![Screenshot](https://github.com/BillWang139967/openstack_install/blob/master/doc/images/principle/vmcreate.png)
-
-虚拟机创建过程：
 
 > * (1)界面或命令行通过RESTful API向keystone获取认证信息。
 > * (2)keystone通过用户请求认证信息，并生成auth-token返回给对应的认证请求。
@@ -43,3 +50,23 @@ OpenStack是一个由NASA（美国国家航空航天局）和Rackspace合作研�
 > * (27)cinder-api向keystone认证token是否有效，并返回验证结果。
 > * (28)token验证通过，nova-compute获得虚拟机持久化存储信息。
 > * (29)nova-compute根据instance的信息调用配置的虚拟化驱动来创建虚拟机。
+
+
+### 2.2 OpenStack 虚拟机创建过程中镜像格式的的变化过程
+
+```
+(1) 镜像
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX        (600M -- qcow2)
+
+(2) nova 拉取镜像
+YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY.part   (600M -- qcow2)
+
+(3) openstack 判断 image 文件的类型是否为 qcow2，如果是，则现将其转化为 raw 格式
+YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY        (8G -- raw)
+
+(4) 创建 vm 时设置的 10 G，则进行 resize 操作
+YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY_10     (10G -- raw)
+
+(5) 本地数据存放
+disk    (739M -- qcow2)
+```
