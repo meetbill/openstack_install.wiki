@@ -70,3 +70,6 @@ YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY_10     (10G -- raw)
 (5) 本地数据存放
 disk    (739M -- qcow2)
 ```
+**cache机制**
+
+   如果之后创建的vm的类型是一样的，如m1.small，并且是同一个image,将不会再去glance下载image文件，而是直接利用本地_base下的YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY_10来直接创建vm的disk文件，大大减少的vm的部署时间。
