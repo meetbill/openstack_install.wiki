@@ -43,7 +43,7 @@ Centos7.3 上部署 ocata
   * [openstack 和 ceph 对接](https://github.com/BillWang139967/openstack_install/wiki/openstack_ceph)
   * [公网访问 openstack 中的虚拟机](https://github.com/BillWang139967/openstack_install/wiki/public_network_access_vm)
 * 定制
-  * 定制 Horizon(https://github.com/BillWang139967/openstack_install/wiki/horizon_customization)
+  * [定制 Horizon](https://github.com/BillWang139967/openstack_install/wiki/horizon_customization)
 ## 4 openstack 原理篇
 * [openstack 和 kvm](https://github.com/BillWang139967/openstack_install/wiki/openstack_kvm)
 * [创建虚拟机流程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
