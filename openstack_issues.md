@@ -77,6 +77,8 @@
 
 删除实例前，收到了neutron network-vif-unplugged 事件
 
+[已修复commit](https://git.openstack.org/cgit/openstack/nova/commit/?id=97e3cb891abd685e2dcb187deb34202a4ed251b2)
+
 ## 2 界面
 ### 2.1 创建实例时创建新卷失败问题
 
