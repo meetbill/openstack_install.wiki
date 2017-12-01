@@ -1,6 +1,18 @@
-## issues
-### 【ocata】计算节点的 neutron 报错
-#### 出错场景
+## issues【ocata】
+<!-- vim-markdown-toc GFM -->
+* [1 计算节点](#1-计算节点)
+    * [1.1 计算节点的 neutron 报错](#11-计算节点的-neutron-报错)
+        * [1.1.1 出错场景](#111-出错场景)
+    * [1.2 计算节点的 nova 报错](#12-计算节点的-nova-报错)
+        * [1.2.1 错误日志](#121-错误日志)
+        * [1.2.2 分析](#122-分析)
+* [2 界面](#2-界面)
+    * [2.1 创建实例时创建新卷失败问题](#21-创建实例时创建新卷失败问题)
+
+<!-- vim-markdown-toc -->
+## 1 计算节点
+### 1.1 计算节点的 neutron 报错
+#### 1.1.1 出错场景
 挂起/关闭实例时，`/var/log/neutron/linuxbridge-agent.log`中报错，但不影响使用
 ```
 2017-10-12 19:42:47.949 14857 INFO neutron.plugins.ml2.drivers.agent._common_agent [req-de491ea7-0b5f-487e-8c77-5613110f59f1 - - - - -] Linux bridge agent Agent out of sync with plugin!
@@ -52,7 +64,21 @@
 2017-10-12 19:42:48.697 14857 ERROR neutron.plugins.ml2.drivers.agent._common_agent ---------------------------------------------------------------------------
 2017-10-12 19:42:48.697 14857 ERROR neutron.plugins.ml2.drivers.agent._common_agent
 ```
-### 创建实例时创建新卷失败问题
+### 1.2 计算节点的 nova 报错
+#### 1.2.1 错误日志
+
+/var/log/nova/nova-compute.log
+```
+2017-12-01 11:15:13.875 27246 WARNING nova.compute.manager [req-ccc8cf73-0355-496b-b42c-0e335ca6add6 928e94ad58544d2593fbeb2fe2b33399 7f85571e17e143caac52d3b2dd2426ad - - -] [instance: a5cc04dc-f00b-4ab5-ab12-b8f3be365005] Received unexpected event network-vif-plugged-07c20a3d-17dc-4838-a33e-c0f95c2e78d4 for instance
+```
+#### 1.2.2 分析
+
+[bug 链接](https://bugs.launchpad.net/nova/+bug/1691615)
+
+删除实例前，收到了neutron network-vif-unplugged 事件
+
+## 2 界面
+### 2.1 创建实例时创建新卷失败问题
 
 ```
 2017-10-23 22:00:54.889 7998 ERROR oslo_messaging.rpc.server [req-6a40ea9d-53cf-47af-98c2-8a3a0ffb0926 4fbbc04387104728ace24fae7df970a1 367aa003a97349ba8fcd54de4a24185b - default default] Exception during message handling
