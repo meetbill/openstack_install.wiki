@@ -62,7 +62,7 @@ Centos7.3 上部署 ocata
    * [to many connections](https://github.com/BillWang139967/openstack_install/wiki/mysql_to_many_connections)
 
 ## 6 其他
-
+* 【提交 bug】[提交 openstack bug](https://launchpad.net/openstack)
 * 【转载】[如何学习 OpenStack](http://www.chenshake.com/learn-how-openstack/)
 * 【todo】[待做事项](https://github.com/BillWang139967/openstack_install/wiki/todo)
 
