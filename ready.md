@@ -1,17 +1,17 @@
 ## 环境准备
 
 <!-- vim-markdown-toc GFM -->
-* [环境要求](#环境要求)
-* [安装操作系统](#安装操作系统)
-* [安装完操作系统后做的事情](#安装完操作系统后做的事情)
-    * [配置网卡](#配置网卡)
-    * [关掉 NetworkManager 和 防火墙](#关掉-networkmanager-和-防火墙)
-    * [重启网络](#重启网络)
-    * [关掉 selinux](#关掉-selinux)
-    * [添加DNS](#添加dns)
+* [1 环境要求](#1-环境要求)
+* [2 安装操作系统](#2-安装操作系统)
+* [3 安装完操作系统后做的事情](#3-安装完操作系统后做的事情)
+    * [3.1 配置网卡](#31-配置网卡)
+    * [3.2 关掉 NetworkManager 和 防火墙](#32-关掉-networkmanager-和-防火墙)
+    * [3.3 重启网络](#33-重启网络)
+    * [3.4 关掉 selinux](#34-关掉-selinux)
+    * [3.5 添加DNS](#35-添加dns)
 
 <!-- vim-markdown-toc -->
-## 环境要求
+## 1 环境要求
 
 * controller 4G内存 1核 双网卡
 * compute    2G内存 1核 双网卡
@@ -21,7 +21,7 @@
 
 物理机->摘要->网络->右键编辑设置->安全->设置混杂模式[接受]
 
-## 安装操作系统
+## 2 安装操作系统
 
 * CentOS7.3 双网卡(两台)---[点击下载ISO](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-Minimal-1611.iso)
 * 安装时配置
@@ -29,9 +29,9 @@
     * [timezone] Asia/Shanghai
     * [language] English
 
-## 安装完操作系统后做的事情
+## 3 安装完操作系统后做的事情
 
-### 配置网卡
+### 3.1 配置网卡
 
 网卡路径`/etc/sysconfig/network-scripts/ifcfg-INTERFACE_NAME`
 
@@ -62,7 +62,7 @@ BOOTPROTO="none"
 
 小提示，虚拟机新增的网卡没有生成配置文件时可以使用 `#nmcli con`命令获取网卡的uuid(此命令需要NetworkManager服务支持)
 
-### 关掉 NetworkManager 和 防火墙
+### 3.2 关掉 NetworkManager 和 防火墙
 ```
 systemctl stop NetworkManager
 systemctl disable NetworkManager
@@ -71,20 +71,20 @@ systemctl stop firewalld
 systemctl disable firewalld
 ```
 
-### 重启网络
+### 3.3 重启网络
 
 重启网络以激活修改`systemctl restart network`。
 
 重启网络失败时可以[戳这](https://github.com/BillWang139967/openstack_install/wiki/op_network)根据步骤进行排查问题
 
-### 关掉 selinux
+### 3.4 关掉 selinux
 
 ```
 sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config
 setenforce 0 
 ```
 
-### 添加DNS
+### 3.5 添加DNS
 
 ```
 echo "nameserver 8.8.8.8" > /etc/resolv.conf
