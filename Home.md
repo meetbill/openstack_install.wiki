@@ -46,7 +46,7 @@ Centos7.3 上部署 ocata
   * [定制 Horizon](https://github.com/BillWang139967/openstack_install/wiki/horizon_customization)
 ## 4 openstack 原理篇
 * [openstack 和 kvm](https://github.com/BillWang139967/openstack_install/wiki/openstack_kvm)
-* [创建虚拟机流程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
+* [创建虚拟机流程及镜像变化过程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
 * [neutron](https://github.com/BillWang139967/openstack_install/wiki/openstack_neutron)
   * [linux bridge](https://github.com/BillWang139967/openstack_install/wiki/linux_bridge)
   * [网卡之混杂模式](https://github.com/BillWang139967/openstack_install/wiki/openstack_if_promisc)
