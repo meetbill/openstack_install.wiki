@@ -56,11 +56,14 @@ Centos7.3 上部署 ocata
 
 ## 5 openstack 运维篇
 
-* [单独执行本项目中的脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_sub_deploy)
-* [在部署完成的机器上修改物理机的 IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
-* [openstack issues](https://github.com/BillWang139967/openstack_install/wiki/openstack_issues)
-* mysql
-   * [to many connections](https://github.com/BillWang139967/openstack_install/wiki/mysql_to_many_connections)
+> * 部署相关
+>   * [单独执行本项目中的脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_sub_deploy)
+>   * [在部署完成的机器上修改物理机的 IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
+> * 服务运行相关
+>   * [查看 openstack 日志](https://github.com/BillWang139967/openstack_install/wiki/openstack_logs)
+>   * [openstack issues](https://github.com/BillWang139967/openstack_install/wiki/openstack_issues)
+>   * mysql
+>     * [to many connections](https://github.com/BillWang139967/openstack_install/wiki/mysql_to_many_connections)
 
 ## 6 其他
 * 【提交 bug】[提交 openstack bug](https://launchpad.net/openstack)
