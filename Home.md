@@ -1,4 +1,4 @@
-# openstack(Ocata) 生产实践
+ # openstack(Ocata) 生产实践
 
 ## 目录
 <!-- vim-markdown-toc GFM -->
@@ -7,8 +7,9 @@
 * [3 openstack 使用篇](#3-openstack-使用篇)
 * [4 openstack 原理篇](#4-openstack-原理篇)
 * [5 openstack 运维篇](#5-openstack-运维篇)
-* [6 其他](#6-其他)
-* [7 比较好的参考资料](#7-比较好的参考资料)
+* [6 openstack 源码篇](#6-openstack-源码篇)
+* [7 其他](#7-其他)
+* [8 比较好的参考资料](#8-比较好的参考资料)
 
 <!-- vim-markdown-toc -->
 
