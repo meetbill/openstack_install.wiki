@@ -64,13 +64,15 @@ Centos7.3 上部署 ocata
 >   * [openstack issues](https://github.com/BillWang139967/openstack_install/wiki/openstack_issues)
 >   * mysql
 >     * [to many connections](https://github.com/BillWang139967/openstack_install/wiki/mysql_to_many_connections)
+## 6 openstack 源码篇
+> * [openstak 工作流程图](https://github.com/int32bit/openstack-workflow)
 
-## 6 其他
+## 7 其他
 > * 【提交 bug】[提交 openstack bug](https://launchpad.net/openstack)
 > * 【转载】[如何学习 OpenStack](http://www.chenshake.com/learn-how-openstack/)
 > * 【todo】[待做事项](https://github.com/BillWang139967/openstack_install/wiki/todo)
 
-## 7 比较好的参考资料
+## 8 比较好的参考资料
 
 > * [tigerlinux](https://github.com/tigerlinux)
 > * [awesome-openstack](https://github.com/ntk148v/awesome-openstack)
