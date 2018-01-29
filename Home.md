@@ -46,6 +46,8 @@ Centos7.3 上部署 ocata
 >   * [虚拟机访问](https://github.com/BillWang139967/openstack_install/wiki/openstack_vm_use)
 > * 定制
 >   * [定制 Horizon](https://github.com/BillWang139967/openstack_install/wiki/horizon_customization)
+> * 安全
+>   * [虚拟机安全管理工具](https://github.com/BillWang139967/shell_menu)
 ## 4 openstack 原理篇
 > * [openstack 和 kvm](https://github.com/BillWang139967/openstack_install/wiki/openstack_kvm)
 > * [创建虚拟机流程及镜像变化过程](https://github.com/BillWang139967/openstack_install/wiki/doc_create_vm)
