@@ -26,8 +26,8 @@
 ```
 ## 3 openstack 服务数据存储位置
 ### 3.1 glance 
-存放镜像
-> * /var/lib/glance/images
+
+> * /var/lib/glance/images 存放镜像/实例快照(实例快照也作为镜像进行存放)
 ### 3.1 nova 
 > * /var/lib/nova
 ### 3.2 cinder
