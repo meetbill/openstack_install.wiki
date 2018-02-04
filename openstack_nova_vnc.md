@@ -2,7 +2,7 @@
 
 在云计算的环境中，实际上更多的时候是使用 VNC 工具去查看云系统中的 VM。以下记录如何查看的方法：
 
-控制节点查看虚拟机的 ID(libvird 的，非 instanc_id)
+计算节点查看虚拟机的 ID(libvird 的，非 instanc_id)
 ```
 [root@meetbill ~]# virsh list --all
  Id    Name                           State
@@ -33,12 +33,11 @@
 ```
 然后在 VNC 查看工具中输入相关连接：
 ```
-在 VNC 客户端上输入 计算节点 IP:7
+在 VNC 客户端上输入 对应的计算节点 IP:7
 ```
 点击 Connect 后就可以连接上 openstack 创建的虚拟机。
 
-如果觉得麻烦，也可以直接通过下面的命令来直接查看：
-
-virsh vncdisplay test_ubuntu // 查看虚拟机的 vnc 端口， 然后就可以通过 vnc 登录来完成虚拟机的安装
-
 【备注】以上采用的方法，实际是直接连接的底层的 libvirt，本质上和上层的 openstack 无太大关系，因此也可以用于其它平台。
+
+## 注意
+放在公网的机器如果可以使用此方法可以连接到 openstack 里面的虚拟机，这样是极其不安全的，需要进行下防护
