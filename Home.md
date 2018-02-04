@@ -56,6 +56,7 @@ Centos7.3 上部署 ocata
 >   * [网卡之混杂模式](https://github.com/BillWang139967/openstack_install/wiki/openstack_if_promisc)
 > * nova
 >   * [metadata](https://github.com/BillWang139967/openstack_install/wiki/openstack_nova_metadata)
+>   * [通过 vnc 客户端连接 openstack 中的虚拟机](https://github.com/BillWang139967/openstack_install/wiki/openstack_nova_vnc)
 
 ## 5 openstack 运维篇
 
