@@ -61,6 +61,9 @@ VNC (Virtual Network Computer) 是虚拟网络计算机的缩写
 
 ![nova_vnc](https://github.com/BillWang139967/openstack_install/blob/master/doc/images/principle/nova_vnc.png?raw=true)
 
+> * vnc_listen 实际是直接连接的底层的 libvirt，本质上和上层的 openstack 无太大关系，端口为 `5900+数字`
+> * 通过浏览器访问的 VNC 服务是，通过 VNC Proxy 连接的，默认端口是 6800
+
 ### 3.1 VNC Proxy 的功能
 
 将公网 (public network) 和私网 (private network) 隔离
