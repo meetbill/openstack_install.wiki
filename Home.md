@@ -70,7 +70,7 @@ CentOS7.3 上部署 Ocata
 >   * MySQL
 >     * [To many connections](https://github.com/BillWang139967/openstack_install/wiki/mysql_to_many_connections)
 ## 6 OpenStack 源码篇
-> * [OpenStak 组件工作流程--推荐](https://github.com/int32bit/openstack-workflow)
+> * [OpenStack 组件工作流程--推荐](https://github.com/int32bit/openstack-workflow)
 
 ## 7 其他
 > * 【提交 Bug】[提交 OpenStack Bug](https://launchpad.net/openstack)
