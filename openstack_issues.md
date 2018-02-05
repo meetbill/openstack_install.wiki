@@ -9,4 +9,4 @@
 > * [X] [在卷管理界面从镜像源创建卷失败](https://github.com/BillWang139967/openstack_install/issues/6)
 
 ## 安全
-> * [ ] [黑客攻击创建后的虚拟机](https://github.com/BillWang139967/openstack_install/issues/7)
+> * [X] [黑客攻击创建后的虚拟机](https://github.com/BillWang139967/openstack_install/issues/7)
