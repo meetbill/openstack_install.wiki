@@ -8,6 +8,8 @@
 * [3 OpenStack 中 VNC 分析](#3-openstack-中-vnc-分析)
     * [3.1 VNC Proxy 的功能](#31-vnc-proxy-的功能)
     * [3.2 VNC Proxy 的运行过程](#32-vnc-proxy-的运行过程)
+    * [3.3 NOVA 中 VNC 相关配置](#33-nova-中-vnc-相关配置)
+    * [3.4 重新设置监听地址后老实例的处理方法](#34-重新设置监听地址后老实例的处理方法)
 
 <!-- vim-markdown-toc -->
 ## 1 VNC
@@ -61,9 +63,6 @@ VNC (Virtual Network Computer) 是虚拟网络计算机的缩写
 
 ![nova_vnc](https://github.com/BillWang139967/openstack_install/blob/master/doc/images/principle/nova_vnc.png?raw=true)
 
-> * vnc_listen 实际是直接连接的底层的 libvirt，本质上和上层的 openstack 无太大关系，端口为 `5900+数字`
-> * 通过浏览器访问的 VNC 服务是，通过 VNC Proxy 连接的，默认端口是 6800
-
 ### 3.1 VNC Proxy 的功能
 
 将公网 (public network) 和私网 (private network) 隔离
@@ -90,3 +89,23 @@ VNC (Virtual Network Computer) 是虚拟网络计算机的缩写
 > * (14) nova-novncproxy 调用 nova-consoleauth 的 check_token 函数
 > * (15) nova-consoleauth 验证了这个 token，将这个 instance 对应的 connect_info 返回给 nova-novncproxy
 > * (16) nova-novncproxy 通过 connect_info 中的 host, port 等信息，连接 compute 节点上的 VNC Server，从而开始了 proxy 的工作
+
+### 3.3 NOVA 中 VNC 相关配置
+
+> * vnc_enabled=True 启用虚拟机的 VNC 功能。
+> * vncserver_listen=0.0.0.0 
+>   * 127.0.0.1(默认)，即只可以从本机进行访问,缺点是浏览器 VNC 访问实例也会失败
+>   * 管理网的 IP 地址
+>   * 0.0.0.0 主要是考虑到动态迁移时，目的宿主机没有相应的 IP 地址，动态迁移会失败。
+> * vncserver_proxyclient_address 该地址指明 vnc proxy 应该通过那个 IP 地址来连接 vncserver，通常是管理网 IP 地址。
+> * novncproxy_base_url=http://SERVICEHOST:6080/vncauto.html 指定浏览器 client 应该连接的地址。
+
+如果 OpenStack 平台架设在公网上,则 vncserver_listen 需要配置为管理网的 IP 地址，否则设置为 `0.0.0.0` 就会使得外网用户可以直接访问虚拟机，非常危险
+
+### 3.4 重新设置监听地址后老实例的处理方法
+
+计算几点重新设置监听地址后(如从`0.0.0.0`,修改为计算节点管理网段的 IP)，老的实例的对外的 VNC 仍然是 `0.0.0.0`
+
+那是因为 `/etc/libvirt/qemu/instance-000000xx.xml` 中配置的监听地址没有变化
+
+可以通过硬重启实例使之(老实例)生效
