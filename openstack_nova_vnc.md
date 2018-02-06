@@ -5,6 +5,7 @@
 * [2 用 VNC 客户端查看 openstack 创建的虚拟机](#2-用-vnc-客户端查看-openstack-创建的虚拟机)
     * [2.1 连接步骤](#21-连接步骤)
     * [2.2 注意](#22-注意)
+    * [2.3 查看外网可以连接的实例](#23-查看外网可以连接的实例)
 * [3 OpenStack 中 VNC 分析](#3-openstack-中-vnc-分析)
     * [3.1 VNC Proxy 的功能](#31-vnc-proxy-的功能)
     * [3.2 VNC Proxy 的运行过程](#32-vnc-proxy-的运行过程)
@@ -59,6 +60,14 @@ VNC (Virtual Network Computer) 是虚拟网络计算机的缩写
 ### 2.2 注意
 放在公网的机器如果可以使用此方法可以连接到 openstack 里面的虚拟机，这样是极其不安全的，需要进行下防护
 
+### 2.3 查看外网可以连接的实例
+
+root 权限登陆计算节点后
+```
+#netstat -tanp | grep kvm | grep LISTEN
+```
+输出的内容中，监听地址为`0.0.0.0`的，都可以外网直接访问此实例
+
 ## 3 OpenStack 中 VNC 分析
 
 ![nova_vnc](https://github.com/BillWang139967/openstack_install/blob/master/doc/images/principle/nova_vnc.png?raw=true)
@@ -109,3 +118,4 @@ VNC (Virtual Network Computer) 是虚拟网络计算机的缩写
 那是因为 `/etc/libvirt/qemu/instance-000000xx.xml` 中配置的监听地址没有变化
 
 可以通过硬重启实例使之(老实例)生效
+
