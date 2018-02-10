@@ -15,6 +15,11 @@
 
 OpenStack 是一个云平台管理的项目，它不是一个软件，主要参考亚马逊 AWS，由很多其他开源软件整合而成的。
 
+学习 OpenStack 大概时间分配
+> * 50% 的时间花费在了网络部分
+> * 30%的时间花费在了存储方面
+> * 20%的时间花费在了计算方面
+
 ## 1 OpenStack 基础篇
 
 > * [OpenStack 版本](https://github.com/BillWang139967/openstack_install/wiki/openstack_version)
