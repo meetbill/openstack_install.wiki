@@ -64,9 +64,10 @@
   SSLCertificateKeyFile /etc/ssl/dashboard-cert-key/xxxx.key
 </VirtualHost>
 ```
-注意：
+其他说明：
 > * 此处配置默认将 80 端口的请求转到 443 端口
 > * 打开 OpenStack 网站无需输入 /dashboard
+> * 访问界面日志会输出到 /var/log/httpd/horizon_error.log 和 /var/log/httpd/horizon_access.log
 
 ### 1.4 重启服务
 
