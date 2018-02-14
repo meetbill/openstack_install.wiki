@@ -53,6 +53,7 @@ CentOS7.3 上部署 Ocata
 > * 定制
 >   * [定制 Horizon](https://github.com/BillWang139967/openstack_install/wiki/horizon_customization)
 > * 安全
+>   * [Horizon 配置 HTTPS](https://github.com/BillWang139967/openstack_install/wiki/horizon_https)
 >   * [虚拟机安全管理工具](https://github.com/BillWang139967/shell_menu)
 ## 4 OpenStack 原理篇
 > * [OpenStack 和 KVM](https://github.com/BillWang139967/openstack_install/wiki/openstack_kvm)
