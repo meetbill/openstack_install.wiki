@@ -25,3 +25,6 @@ back_dir=/openstack/mysql_backup
 db_list=nova|nova_api|nova_cell0|neutron|keystone|glance|cinder
 log_dir=/openstack/mysql_backup/logs
 ```
+## 测试
+
+bash /opt/X_crontab/mysqlbackup/backmysql.sh
