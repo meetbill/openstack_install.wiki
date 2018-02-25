@@ -2,7 +2,7 @@
 
 ## 准备
 
-> * [MySQL toos](https://github.com/BillWang139967/mysql_tools)
+> * [MySQL tools 安装](https://github.com/BillWang139967/mysql_tools)
 > * 需要备份数据的服务器上安装 MySQL client
 >   * yum -y install mysql
 > * Controller 服务器上创建 MySQL 普通用户访问权限(在 MySQL 中执行)
