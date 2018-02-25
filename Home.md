@@ -60,6 +60,8 @@ CentOS7.3 上部署 Ocata
 >   * [单独执行本项目中的脚本](https://github.com/BillWang139967/openstack_install/wiki/openstack_sub_deploy)
 >   * [在部署完成的机器上修改物理机的 IP](https://github.com/BillWang139967/openstack_install/wiki/openstack_alter_ip)
 >   * [生成 OpenStack 本地源](https://github.com/BillWang139967/openstack_install/wiki/openstack_local_repo)
+> * 备份相关
+>   * [MySQL 备份](https://github.com/BillWang139967/openstack_install/wiki/openstack_mysql_backup)
 > * 服务运行相关
 >   * [查看 OpenStack 日志](https://github.com/BillWang139967/openstack_install/wiki/openstack_logs)
 >   * [OpenStack issues](https://github.com/BillWang139967/openstack_install/wiki/openstack_issues)
