@@ -79,3 +79,8 @@ CentOS7.3 上部署 Ocata
 
 > * [Tigerlinux](https://github.com/tigerlinux)
 > * [Awesome-openstack](https://github.com/ntk148v/awesome-openstack)
+
+
+## Stargazers over time
+
+[![Stargazers over time](https://starchart.cc/meetbill/openstack_install.svg)](https://starchart.cc/meetbill/openstack_install)
